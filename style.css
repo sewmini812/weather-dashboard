@@ -1,11 +1,16 @@
 body {
   font-family: Arial, sans-serif;
-  /* background: linear-gradient(to right, #01315c, #667eeb); */
-  background: rgb(1, 1, 112);
+  /* Full-screen background image */
+  background-image: url('image1.jpg'); /* <-- Replace with your image path */
+  background-size: cover;       
+  background-position: center;  
+  background-repeat: no-repeat; 
+  
   color: #ffffff;
   text-align: center;
   margin: 0;
   padding: 0;
+  height: 100vh;               
 }
 
 .app {
@@ -16,7 +21,7 @@ input, button {
   padding: 10px;
   border: none;
   border-radius: 5px;
-  background: rgb(187, 191, 255);
+  background: rgba(187, 191, 255, 0.8);
 }
 
 button {
@@ -29,7 +34,6 @@ button {
   margin-top: 20px;
   padding: 25px;
   background: rgba(187, 202, 243, 0.9);
-  
   color: #000000;
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
   animation: slideUp 0.6s ease-in-out;
